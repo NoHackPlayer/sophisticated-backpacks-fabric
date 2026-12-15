@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "sophisticatedbackpacks",
+  "version": "${version}",
+  "name": "Sophisticated Backpacks (Fabric 26.3)",
+  "description": "Upgradable, dyeable, placeable backpacks with Magnet, Feeding, Compacting, Void, Refill, Smelting, Crafting, Stack, Everlasting, XP Pump, Inception, and Jukebox upgrades.",
+  "authors": [
+    "NoHackPlayer"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.nohackplayer.sophisticatedbackpacks.SophisticatedBackpacksMod"
+    ],
+    "client": [
+      "com.nohackplayer.sophisticatedbackpacks.client.SophisticatedBackpacksClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.0",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

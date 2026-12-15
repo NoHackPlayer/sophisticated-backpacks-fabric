@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "MMM",
+    "MBM",
+    "MMM"
+  ],
+  "key": {
+    "M": "minecraft:diamond",
+    "B": "sophisticatedbackpacks:gold_backpack"
+  },
+  "result": {
+    "id": "sophisticatedbackpacks:diamond_backpack",
+    "count": 1
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " T ",
+    "SBU",
+    " R "
+  ],
+  "key": {
+    "T": "minecraft:gold_ingot",
+    "S": "minecraft:lapis_lazuli",
+    "U": "minecraft:lapis_lazuli",
+    "B": "sophisticatedbackpacks:magnet_upgrade",
+    "R": "minecraft:redstone"
+  },
+  "result": {
+    "id": "sophisticatedbackpacks:advanced_magnet_upgrade",
+    "count": 1
+  }
+}

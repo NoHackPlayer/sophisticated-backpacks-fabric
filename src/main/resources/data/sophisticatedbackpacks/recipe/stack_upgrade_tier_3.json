@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " T ",
+    "SBU",
+    " R "
+  ],
+  "key": {
+    "T": "minecraft:diamond_block",
+    "S": "minecraft:diamond",
+    "U": "minecraft:diamond",
+    "B": "sophisticatedbackpacks:stack_upgrade_tier_2",
+    "R": "minecraft:redstone"
+  },
+  "result": {
+    "id": "sophisticatedbackpacks:stack_upgrade_tier_3",
+    "count": 1
+  }
+}

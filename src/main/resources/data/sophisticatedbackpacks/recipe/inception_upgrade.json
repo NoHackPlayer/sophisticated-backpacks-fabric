@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " T ",
+    "SBU",
+    " R "
+  ],
+  "key": {
+    "T": "minecraft:nether_star",
+    "S": "minecraft:ender_eye",
+    "U": "minecraft:ender_eye",
+    "B": "sophisticatedbackpacks:upgrade_base",
+    "R": "minecraft:redstone"
+  },
+  "result": {
+    "id": "sophisticatedbackpacks:inception_upgrade",
+    "count": 1
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " T ",
+    "SBU",
+    " R "
+  ],
+  "key": {
+    "T": "minecraft:enchanted_golden_apple",
+    "S": "minecraft:gold_ingot",
+    "U": "minecraft:gold_ingot",
+    "B": "sophisticatedbackpacks:feeding_upgrade",
+    "R": "minecraft:redstone"
+  },
+  "result": {
+    "id": "sophisticatedbackpacks:advanced_feeding_upgrade",
+    "count": 1
+  }
+}

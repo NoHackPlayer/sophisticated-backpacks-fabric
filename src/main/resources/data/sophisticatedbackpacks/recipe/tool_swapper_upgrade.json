@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " T ",
+    "SBU",
+    " R "
+  ],
+  "key": {
+    "T": "minecraft:iron_pickaxe",
+    "S": "minecraft:iron_sword",
+    "U": "minecraft:iron_sword",
+    "B": "sophisticatedbackpacks:upgrade_base",
+    "R": "minecraft:redstone"
+  },
+  "result": {
+    "id": "sophisticatedbackpacks:tool_swapper_upgrade",
+    "count": 1
+  }
+}

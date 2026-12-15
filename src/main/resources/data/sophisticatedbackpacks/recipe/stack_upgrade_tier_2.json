@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " T ",
+    "SBU",
+    " R "
+  ],
+  "key": {
+    "T": "minecraft:gold_block",
+    "S": "minecraft:gold_ingot",
+    "U": "minecraft:gold_ingot",
+    "B": "sophisticatedbackpacks:stack_upgrade_tier_1",
+    "R": "minecraft:redstone"
+  },
+  "result": {
+    "id": "sophisticatedbackpacks:stack_upgrade_tier_2",
+    "count": 1
+  }
+}

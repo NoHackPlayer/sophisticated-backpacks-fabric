@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " T ",
+    "SBU",
+    " R "
+  ],
+  "key": {
+    "T": "minecraft:golden_apple",
+    "S": "minecraft:golden_carrot",
+    "U": "minecraft:golden_carrot",
+    "B": "sophisticatedbackpacks:upgrade_base",
+    "R": "minecraft:redstone"
+  },
+  "result": {
+    "id": "sophisticatedbackpacks:feeding_upgrade",
+    "count": 1
+  }
+}
