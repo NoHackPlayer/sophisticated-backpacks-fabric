@@ -30,7 +30,6 @@ public final class UpgradeEngine {
             Map.entry(Items.GOLD_NUGGET, Items.GOLD_INGOT),
             Map.entry(Items.IRON_INGOT, Items.IRON_BLOCK),
             Map.entry(Items.GOLD_INGOT, Items.GOLD_BLOCK),
-            Map.entry(Items.COPPER_INGOT, Items.COPPER_BLOCK),
             Map.entry(Items.DIAMOND, Items.DIAMOND_BLOCK),
             Map.entry(Items.EMERALD, Items.EMERALD_BLOCK),
             Map.entry(Items.COAL, Items.COAL_BLOCK),

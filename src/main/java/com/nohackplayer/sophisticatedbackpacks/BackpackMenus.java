@@ -12,7 +12,7 @@ import net.minecraft.world.SimpleMenuProvider;
 import net.minecraft.world.entity.player.Inventory;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.inventory.ChestMenu;
-import net.minecraft.world.inventory.ClickType;
+import net.minecraft.world.inventory.ContainerInput;
 import net.minecraft.world.inventory.ContainerLevelAccess;
 import net.minecraft.world.inventory.CraftingMenu;
 import net.minecraft.world.inventory.MenuType;
@@ -54,13 +54,13 @@ public final class BackpackMenus {
             if (i < activeOnPage) {
                 container.setItem(i, allItems.get(pageOffset + i));
             } else {
-                container.setItem(i, makeButton(Items.GRAY_STAINED_GLASS_PANE, " ", ChatFormatting.DARK_GRAY));
+                container.setItem(i, makeButton(Items.GLASS_PANE, " ", ChatFormatting.DARK_GRAY));
             }
         }
 
         // Bottom control bar (slots 45..53)
         for (int i = 45; i < 54; i++) {
-            container.setItem(i, makeButton(Items.BLACK_STAINED_GLASS_PANE, " ", ChatFormatting.DARK_GRAY));
+            container.setItem(i, makeButton(Items.GLASS_PANE, " ", ChatFormatting.DARK_GRAY));
         }
         if (totalPages > 1) {
             container.setItem(45, makeButton(Items.ARROW, "◀ Prev Page", ChatFormatting.YELLOW));
@@ -94,7 +94,7 @@ public final class BackpackMenus {
             }
 
             @Override
-            public void clicked(int slotId, int button, ClickType clickType, Player clickingPlayer) {
+            public void clicked(int slotId, int button, ContainerInput clickType, Player clickingPlayer) {
                 if (slotId >= activeOnPage && slotId < 45) {
                     return; // Locked slot
                 }
@@ -162,7 +162,7 @@ public final class BackpackMenus {
             if (i < tier.upgradeSlots) {
                 container.setItem(i, upgrades.get(i));
             } else {
-                container.setItem(i, makeButton(Items.RED_STAINED_GLASS_PANE, "Locked Upgrade Slot", ChatFormatting.RED));
+                container.setItem(i, makeButton(Items.BARRIER, "Locked Upgrade Slot", ChatFormatting.RED));
             }
         }
         container.setItem(8, makeButton(Items.CHEST, "◀ Back to Backpack", ChatFormatting.YELLOW));
@@ -182,7 +182,7 @@ public final class BackpackMenus {
             }
 
             @Override
-            public void clicked(int slotId, int button, ClickType clickType, Player clickingPlayer) {
+            public void clicked(int slotId, int button, ContainerInput clickType, Player clickingPlayer) {
                 if (slotId >= tier.upgradeSlots && slotId < 8) {
                     return; // Locked upgrade slot
                 }
