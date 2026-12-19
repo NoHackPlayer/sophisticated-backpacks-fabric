@@ -56,7 +56,7 @@ public class BackpackBlock extends Block {
                 ItemStack picked = PlacedBackpackStore.remove(level, pos);
                 level.removeBlock(pos, false);
                 if (!sp.getInventory().add(picked)) {
-                    sp.drop(picked, false);
+                    level.addFreshEntity(new ItemEntity(level, pos.getX() + 0.5, pos.getY() + 0.5, pos.getZ() + 0.5, picked));
                 }
             } else {
                 final BlockPos targetPos = pos.immutable();
